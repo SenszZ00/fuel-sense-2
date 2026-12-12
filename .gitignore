@@ -1,0 +1,10 @@
+.neon
+node_modules/
+.env.local
+.env
+dist/
+mobile/.dart_tool/
+mobile/build/
+admin/dist/
+admin/node_modules/
+admin/tsconfig.tsbuildinfo
